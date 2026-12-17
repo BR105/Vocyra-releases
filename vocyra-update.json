@@ -1,6 +1,6 @@
 {
-    "version":  "0.1.18",
-    "date":  "2026-11-26",
-    "notes":  "Limitador en el audio que va a Discord: varios sonidos a la vez ya no saturan. Deshacer al quitar un sonido. Modo No molestar para streamers. Palabras que tocan sonidos al decirlas. Mini tablero más pulido (esquinas, transparencia y cerrar). Compartir en vivo el audio de una app (Spotify, navegador, juego) con Discord. Consejo para usar el perfil «Estudio» de Discord y que tus sonidos se oigan bien.",
+    "version":  "0.1.19",
+    "date":  "2026-12-16",
+    "notes":  "Ya no se pueden abrir dos Vocyra a la vez: con dos abiertas tu voz llegaba doble a Discord (normal y con la Voz IA como eco); abrirla otra vez ahora muestra la que ya tenías. Editor de sonidos como de video: clic en la onda para poner la línea de reproducción donde quieras, Espacio para escuchar y pausar desde ahí, I y O para marcar el inicio y el fin, y la rueda del ratón acerca justo donde apuntas.",
     "url":  "https://github.com/BR105/Vocyra-releases/releases/latest/download/Vocyra-portable.zip"
 }

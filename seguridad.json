@@ -1,5 +1,7 @@
 {
-    "version":  "0.1.18",
-    "fecha":  "2026-11-26",
-    "sha256":  "87c07f874d8fed9cac147bf51b268ef5df9a110807b85c5151cdee3d4d9a359b"
+    "version":  "0.1.19",
+    "fecha":  "2026-12-16",
+    "sha256":  "4f0c667f3236b93e229c3b0a02b47b1de891ffe365d87ccd1c55424f08d17c96",
+    "detecciones":  0,
+    "total":  0
 }
